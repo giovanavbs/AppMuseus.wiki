@@ -1,3 +1,5 @@
+(as telas descritas nessa Wiki são da versão anterior do aplicativo prototipado, por isso não correspondem as reais apresentadas no video)
+
 # TELA 1 
 
 <img src="https://github.com/giovanavbs/flutter_cience/blob/main/img_wiki/tela1.jpeg" width="350" height="450">
